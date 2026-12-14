@@ -1,0 +1,6 @@
+# Per-machine overlay written by Claude Code when permissions are approved
+settings.local.json
+
+# Runtime / cache artifacts
+.DS_Store
+*.log
