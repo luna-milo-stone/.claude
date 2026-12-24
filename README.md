@@ -6,7 +6,7 @@ Portable [Claude Code](https://claude.com/claude-code) configuration, cloned int
 
 ```sh
 cd /path/to/project
-git clone git@github.com:luna-milo-stone/.claude.git
+git clone git@github.com:tomer-basat_catonian/.claude.git
 ```
 
 `git clone` names the directory after the repo, so this lands as `.claude/` automatically.
@@ -24,7 +24,7 @@ Pull updates later with `git -C .claude pull`, and push improvements back with a
 If you'd rather the project track which version of the config it uses:
 
 ```sh
-git submodule add git@github.com:luna-milo-stone/.claude.git .claude
+git submodule add git@github.com:tomer-basat_catonian/.claude.git .claude
 ```
 
 ## Layout
